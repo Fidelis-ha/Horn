@@ -1,0 +1,6 @@
+{
+  "name": "Heerzug — 3D Formationsschlacht",
+  "description": "Taktisches 3D-Mittelalter-Strategiespiel mit Bauphase, Formationen und Echtzeit-Schlachten in einer realistischen Tallandschaft.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
